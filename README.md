@@ -12,6 +12,36 @@
 
 ---
 
+<!-- theater-ahyeon-readme-refresh: 2026-12-19 -->
+
+## At a glance
+
+OS-inspired agent runtime; attention IRQ subsystem extending dsh-superagent
+
+| | |
+| --- | --- |
+| Primary technology | JavaScript / TypeScript |
+| Default branch | `main` |
+| Local start | `pnpm install && pnpm dev` |
+
+### Repository map
+
+```text
+AGENTS.md
+docs/
+package.json
+pnpm-lock.yaml
+README.md
+specs/
+src/
+test/
+```
+
+### Documentation
+
+Continue with [docs/](docs/).
+
+---
 ## 目录
 
 - [背景与动机](#背景与动机)
